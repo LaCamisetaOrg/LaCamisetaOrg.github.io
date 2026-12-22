@@ -11,6 +11,10 @@ images:
     alt: "Banderazo contra el acuerdo con EE.UU., el superRigi y la Ley de Defensa de la Soberanía Nacional. 11 horas concentración en Rivadavia y Rodriguez Peña. 12 horas Banderazo. 15 horas Ronda a la Plaza Congreso. 15:30 a 16:30 raio abierta."
     highlight: true
     main: true
+  - src: "/assets/images/2212info.jpg"
+    alt: "Inormación"
+    highlight: false
+    main: false
 ---
 
 Banderazo contra el acuerdo con EE.UU., el superRigi y la Ley de Defensa de la Soberanía Nacional. 
